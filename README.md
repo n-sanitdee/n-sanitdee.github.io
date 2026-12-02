@@ -83,8 +83,8 @@ B.A. Linguistics — *First Class Honors* &nbsp;·&nbsp; GPA 3.84 / 4.00
 
 ## 📚 Publications & Presentations
 
+- **Under review** — *Passive voice and agency in media discourse on the Russo-Ukrainian War.* Journal article under review, developed from the M.A. thesis.
 - **In preparation** — *LannaBench: Evaluating Northern Thai Dialect Understanding in Large Language Models.* Manuscript in preparation.
-- **In preparation** — *Passive voice and agency in media discourse on the Russo-Ukrainian War.* Journal article in preparation, developed from the M.A. thesis.
 - **Nov 2026** — *A Corpus-Based Analysis of Thai LGBTQ+ Colloquials through Construction Grammar.* Oral presentation at the 3rd International Conference on Southeast Asian Socio-Cultural Studies (ICSAS 2026), National Chengchi University, Taipei, Taiwan — Session D4, 15 Nov 2026. [Book of abstracts](https://sites.google.com/view/icsas2026/program/book-of-abstracts) · [Slides](https://drive.google.com/file/d/15x8ZE75QPCyFqyoHqcYzSm4nnzzI152M/view) · [Video](https://youtu.be/iioTUwr95e0)
 - **May 2026** — *Thai LGBTQ+ Colloquials Through the Lens of Construction Grammar.* Presented at the 25th Graduate Student Conference in Sociology and Anthropology (SocAntNet#25), Mahidol University, 6–7 May 2026; published in the conference proceedings. [Proceedings, p. 672](https://drive.google.com/file/d/1CI3og669Vjfy1D1dc5X0TIubdiNug9Xm/view)
 
