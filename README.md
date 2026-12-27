@@ -17,7 +17,7 @@ Teach business English at undergraduate level.
 - **Principal investigator, SaWatDiJao (LannaBench)** — UTCC Seed Research Fund project, approved Nov 2026.
 - **Chair, [World News & Views](https://n-sanitdee.github.io/world-news/)** — a student-led English news circle in the EPIC department, relaunched in a monthly format focused on translation and vocabulary.
 
-### Language Expert &nbsp;·&nbsp; **Cognizant Solutions Technology** &nbsp;<sub>`Remote`</sub>
+### Language Expert &nbsp;·&nbsp; **Cognizant Technology Solutions** &nbsp;<sub>`Remote`</sub>
 *Oct 2024 — Jun 2025*
 Evaluated and annotated AI model responses to train and refine one of the world's leading generative AI systems.
 
